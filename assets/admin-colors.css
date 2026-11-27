@@ -1,0 +1,175 @@
+/*
+ * Penny Farthing – admin color scheme.
+ * Dark walnut, burgundy and brass, like the theme.
+ * Users → Profile → Admin Color Scheme → Penny Farthing.
+ */
+
+/* Links and buttons */
+a { color: #6E2233; }
+a:hover, a:active, a:focus { color: #A97A2C; }
+
+/* Secondary buttons first, so the primary rules below always win */
+.wp-core-ui .button,
+.wp-core-ui .button-secondary {
+	color: #6E2233;
+	border-color: #6E2233;
+}
+.wp-core-ui .button:hover,
+.wp-core-ui .button-secondary:hover {
+	background: #F7EEDB;
+	border-color: #561A28;
+	color: #561A28;
+}
+.wp-core-ui .button:focus,
+.wp-core-ui .button-secondary:focus {
+	border-color: #6E2233;
+	box-shadow: 0 0 0 1px #6E2233;
+	color: #561A28;
+}
+
+/* Primary buttons: parchment-white text on burgundy */
+.wp-core-ui .button.button-primary,
+.wp-core-ui .button-primary {
+	background: #6E2233;
+	border-color: #6E2233;
+	color: #fff;
+}
+.wp-core-ui .button.button-primary:hover,
+.wp-core-ui .button.button-primary:focus,
+.wp-core-ui .button-primary:hover,
+.wp-core-ui .button-primary:focus {
+	background: #561A28;
+	border-color: #561A28;
+	color: #fff;
+}
+.wp-core-ui .button.button-primary:focus,
+.wp-core-ui .button-primary:focus {
+	box-shadow: 0 0 0 1px #fff, 0 0 0 3px #6E2233;
+}
+.wp-core-ui .button.button-primary:disabled,
+.wp-core-ui .button.button-primary.disabled,
+.wp-core-ui .button-primary:disabled,
+.wp-core-ui .button-primary.disabled {
+	background: #A88A90 !important;
+	border-color: #A88A90 !important;
+	color: #F7EEDB !important;
+}
+
+input[type="checkbox"]:checked::before { content: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2020%2020%27%3E%3Cpath%20d%3D%27M14.83%204.89l1.34.94-5.81%208.38H9.02L5.78%209.67l1.34-1.25%202.57%202.4z%27%20fill%3D%27%236E2233%27%2F%3E%3C%2Fsvg%3E"); }
+input[type="radio"]:checked::before { background: #6E2233; }
+input[type="text"]:focus, input[type="search"]:focus, input[type="email"]:focus,
+input[type="url"]:focus, input[type="password"]:focus, input[type="number"]:focus,
+input[type="checkbox"]:focus, input[type="radio"]:focus, select:focus, textarea:focus {
+	border-color: #A97A2C;
+	box-shadow: 0 0 0 1px #A97A2C;
+}
+
+/* Admin menu */
+#adminmenuback,
+#adminmenuwrap,
+#adminmenu { background: #2E2622; }
+
+#adminmenu a { color: #F7EEDB; }
+#adminmenu div.wp-menu-image::before { color: #D9C08A; }
+
+#adminmenu a:hover,
+#adminmenu li.menu-top:hover,
+#adminmenu li.opensub > a.menu-top,
+#adminmenu li > a.menu-top:focus {
+	background: #3B302A;
+	color: #E2C27A;
+}
+#adminmenu li.menu-top:hover div.wp-menu-image::before,
+#adminmenu li.opensub > a.menu-top div.wp-menu-image::before,
+#adminmenu li > a.menu-top:focus div.wp-menu-image::before { color: #E2C27A; }
+
+#adminmenu .wp-submenu,
+#adminmenu .wp-has-current-submenu .wp-submenu,
+#adminmenu .wp-has-current-submenu.opensub .wp-submenu,
+#adminmenu a.wp-has-current-submenu:focus + .wp-submenu,
+.folded #adminmenu .wp-has-current-submenu .wp-submenu { background: #3B302A; }
+
+#adminmenu .wp-submenu .wp-submenu-head { color: #F7EEDB; }
+#adminmenu .wp-submenu a,
+#adminmenu .wp-has-current-submenu .wp-submenu a { color: #E6D9BE; }
+#adminmenu .wp-submenu a:hover,
+#adminmenu .wp-submenu a:focus { color: #E2C27A; }
+#adminmenu .wp-submenu li.current a,
+#adminmenu .wp-submenu li.current a:hover,
+#adminmenu .wp-submenu li.current a:focus { color: #fff; }
+
+#adminmenu li.wp-has-submenu.wp-not-current-submenu.opensub:hover::after,
+#adminmenu li.wp-has-submenu.wp-not-current-submenu:focus-within::after { border-right-color: #3B302A; }
+
+#adminmenu li.current a.menu-top,
+#adminmenu li.wp-has-current-submenu a.wp-has-current-submenu,
+#adminmenu li.wp-has-current-submenu .wp-submenu .wp-submenu-head,
+.folded #adminmenu li.current.menu-top {
+	background: #6E2233;
+	color: #fff;
+}
+#adminmenu li.wp-has-current-submenu div.wp-menu-image::before,
+#adminmenu a.current:hover div.wp-menu-image::before,
+#adminmenu li.current div.wp-menu-image::before { color: #fff; }
+
+#adminmenu .awaiting-mod,
+#adminmenu .update-plugins {
+	background: #A97A2C;
+	color: #fff;
+}
+#adminmenu li.current a .awaiting-mod,
+#adminmenu li a.wp-has-current-submenu .update-plugins,
+#adminmenu li:hover a .awaiting-mod,
+#adminmenu li.menu-top:hover > a .update-plugins {
+	background: #2E2622;
+	color: #fff;
+}
+
+#collapse-button { color: #D9C08A; }
+#collapse-button:hover,
+#collapse-button:focus { color: #E2C27A; }
+
+/* Toolbar */
+#wpadminbar { background: #2E2622; color: #F7EEDB; }
+#wpadminbar .ab-item,
+#wpadminbar a.ab-item,
+#wpadminbar > #wp-toolbar span.ab-label,
+#wpadminbar > #wp-toolbar span.noticon { color: #F7EEDB; }
+#wpadminbar .ab-icon,
+#wpadminbar .ab-icon::before,
+#wpadminbar .ab-item::before,
+#wpadminbar .ab-item::after { color: #D9C08A; }
+
+#wpadminbar:not(.mobile) .ab-top-menu > li:hover > .ab-item,
+#wpadminbar:not(.mobile) .ab-top-menu > li > .ab-item:focus,
+#wpadminbar.nojq .quicklinks .ab-top-menu > li > .ab-item:focus,
+#wpadminbar .ab-top-menu > li.hover > .ab-item {
+	background: #3B302A;
+	color: #E2C27A;
+}
+#wpadminbar:not(.mobile) li:hover .ab-icon::before,
+#wpadminbar:not(.mobile) li:hover .ab-item::before,
+#wpadminbar:not(.mobile) li:hover .ab-item::after { color: #E2C27A; }
+
+#wpadminbar .menupop .ab-sub-wrapper,
+#wpadminbar .shortlink-input { background: #3B302A; }
+#wpadminbar .quicklinks .menupop ul.ab-sub-secondary,
+#wpadminbar .quicklinks .menupop ul.ab-sub-secondary .ab-submenu { background: #4A3C34; }
+
+#wpadminbar .ab-submenu .ab-item,
+#wpadminbar .quicklinks .menupop ul li a,
+#wpadminbar .quicklinks .menupop.hover ul li a { color: #E6D9BE; }
+#wpadminbar .quicklinks .menupop ul li a:hover,
+#wpadminbar .quicklinks .menupop ul li a:focus,
+#wpadminbar .quicklinks .menupop.hover ul li a:hover,
+#wpadminbar .quicklinks .menupop.hover ul li a:focus { color: #E2C27A; }
+
+#wpadminbar #adminbarsearch::before { color: #D9C08A; }
+
+/* Notices and details */
+.notice-info, div.updated { border-left-color: #A97A2C; }
+.wrap .page-title-action,
+.wrap .page-title-action:active { border-color: #6E2233; color: #6E2233; }
+.wrap .page-title-action:hover { background: #F7EEDB; border-color: #561A28; color: #561A28; }
+.view-switch a.current::before { color: #6E2233; }
+.nav-tab-active, .nav-tab-active:hover, .nav-tab-active:focus { border-bottom-color: #f0f0f1; }
