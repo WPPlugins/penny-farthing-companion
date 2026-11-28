@@ -87,6 +87,14 @@ Yes. In Settings → General tick "Dress the login page in the active Penny Fart
 
 Penny Farthing Companion is translation ready. Want it in your language? Translations are warmly welcome on translate.wordpress.org.
 
+== Screenshots ==
+
+1. The theme welcome page: click a mood and the site changes its dress right away. The active mood has a green check.
+2. The Mood menu in the toolbar: switch, preview or undo while you look at your site. The Moods widget waits on the Dashboard.
+3. The Victorian "Penny Farthing" admin colour scheme, in Users → Profile.
+4. Settings → General: the optional login page, off by default.
+5. The login page dressed in the active mood.
+
 == Changelog ==
 
 = 1.0.0 =
